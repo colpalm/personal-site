@@ -1,0 +1,7 @@
+{{/* Page view counts via GoatCounter, which sets no cookies, so no consent banner is needed.
+     Production only, so local `hugo server` visits don't count. Renders nothing until params.goatcounter is set. */}}
+{{- if hugo.IsProduction }}
+  {{- with site.Params.goatcounter }}
+    <script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {{- end }}
+{{- end }}
